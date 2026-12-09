@@ -1,0 +1,242 @@
+[
+  {
+    "categoria": "Animali",
+    "testo": "I polpi hanno tre cuori: due spingono il sangue verso le branchie e uno verso il resto del corpo."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "Su Venere una rotazione completa dura più di un anno venusiano."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "Il ghiaccio galleggia perché è meno denso dell’acqua liquida."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "La carta fu sviluppata in Cina molti secoli prima della stampa europea a caratteri mobili."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "Il bambù appartiene alla famiglia delle graminacee, come il grano."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "Il GPS deve tenere conto degli effetti della relatività per mantenere la precisione."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "Il pomodoro è botanicamente un frutto, anche se in cucina viene trattato come un ortaggio."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "Le api comunicano la direzione e la distanza del cibo attraverso una danza."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "La luce del Sole impiega circa otto minuti e venti secondi per raggiungere la Terra."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "Il ghiaccio secco è anidride carbonica solida: a pressione atmosferica passa direttamente allo stato gassoso."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "Gli antichi Romani utilizzavano il calcestruzzo per costruire porti, edifici e cupole."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "I licheni sono associazioni tra funghi e organismi capaci di fotosintesi."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "Il codice QR fu inventato in Giappone nel 1994 per tracciare componenti industriali."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "La vaniglia deriva dai frutti di alcune specie di orchidee."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "I vombati producono escrementi dalla caratteristica forma cubica."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "La Luna si allontana dalla Terra di circa 3,8 centimetri all’anno."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "Il sale può abbassare il punto di congelamento dell’acqua."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "La prima fotografia permanente conosciuta risale agli anni Venti dell’Ottocento."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "Le sequoie costiere possono superare i cento metri di altezza."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "La fibra ottica trasmette informazioni attraverso impulsi luminosi."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "Il cioccolato nasce dai semi del cacao, che vengono fermentati e poi essiccati."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "Le impronte digitali dei koala sono sorprendentemente simili a quelle umane."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "Marte ospita Olympus Mons, un gigantesco vulcano alto oltre venti chilometri."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "Un frigorifero non crea freddo: trasferisce calore dall’interno verso l’esterno."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "La parola algoritmo deriva dal nome del matematico al-Khwarizmi."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "I coralli sono animali, non piante né rocce."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "Il Bluetooth prende il nome dal re danese Harald Dente Azzurro."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "Lo zafferano si ricava dagli stigmi del fiore Crocus sativus."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "I delfini possono dormire con un emisfero cerebrale alla volta."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "Saturno ha una densità media inferiore a quella dell’acqua."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "La sublimazione è il passaggio diretto dallo stato solido a quello gassoso."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "L’Università di Bologna fa risalire la propria fondazione al 1088."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "I funghi appartengono a un regno distinto da quello delle piante."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "Un codice a barre tradizionale rappresenta dati mediante linee e spazi di diversa larghezza."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "Le arachidi sono legumi, come piselli e fagioli."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "Le farfalle possiedono recettori del gusto anche sulle zampe."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "Su Mercurio un giorno solare dura circa 176 giorni terrestri."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "L’evaporazione del sudore sottrae calore alla pelle e contribuisce a raffreddarla."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "Il sistema metrico decimale nacque in Francia alla fine del Settecento."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "La fotosintesi delle piante libera ossigeno a partire dall’acqua."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "Il primo sito web fu sviluppato al CERN da Tim Berners-Lee."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "Il lievito produce anidride carbonica durante la fermentazione, facendo gonfiare l’impasto."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "Gli squali esistevano prima della comparsa dei primi alberi."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "Giove è il pianeta più grande del Sistema solare."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "La brina si forma quando il vapore acqueo si deposita come ghiaccio su superfici fredde."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "La bussola magnetica era utilizzata in Cina prima di diffondersi in Europa."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "Il colore autunnale delle foglie emerge anche grazie alla degradazione della clorofilla."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "I pannelli fotovoltaici trasformano direttamente la luce in energia elettrica."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "L’ananas è formato dalla fusione di molti piccoli frutti."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "I colibrì possono volare all’indietro."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "La Stazione spaziale internazionale compie un’orbita in circa 90 minuti."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "L’acqua pura raggiunge la massima densità intorno a 4 °C."
+  },
+  {
+    "categoria": "Storia",
+    "testo": "Il nome della moneta euro fu adottato nel 1995."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "Il diamante e la grafite sono entrambi costituiti da carbonio."
+  },
+  {
+    "categoria": "Tecnologia",
+    "testo": "Un microfono converte le vibrazioni sonore in un segnale elettrico."
+  },
+  {
+    "categoria": "Alimentazione",
+    "testo": "Il colore arancione delle carote è dovuto soprattutto ai carotenoidi."
+  },
+  {
+    "categoria": "Animali",
+    "testo": "Le lontre marine utilizzano talvolta pietre per aprire i gusci delle prede."
+  },
+  {
+    "categoria": "Spazio",
+    "testo": "Il Sole contiene circa il 99,8% della massa del Sistema solare."
+  },
+  {
+    "categoria": "Freddo",
+    "testo": "L’azoto liquido bolle a circa −196 °C alla pressione atmosferica."
+  },
+  {
+    "categoria": "Natura",
+    "testo": "I fulmini riscaldano l’aria circostante, provocando la rapida espansione che genera il tuono."
+  }
+]
